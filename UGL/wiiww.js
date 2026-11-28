@@ -1,11 +1,13 @@
 gdata.wiiww = {
     A1: [ // Good
-    "And Yet It Moves"
+    "And Yet It Moves",
+    "Art of Balance"
     ],
     A2: [
     "Alien Crush Returns"
     ],
     A3: [
+    "Bomberman Blast"
     ],
     B1: [ // Decent
     ],
