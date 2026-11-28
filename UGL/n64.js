@@ -2,7 +2,6 @@ gdata.n64 = {
     A1: [
     "⭐Banjo-Kazooie",
     "⭐Banjo-Tooie",
-    "⭐Diddy Kong Racing",
     "⭐GoldenEye 007",
     "⭐Mario Kart 64",
     "⭐Perfect Dark",
@@ -11,6 +10,7 @@ gdata.n64 = {
     "⭐The Legend of Zelda: Majora's Mask",
     "⭐The Legend of Zelda: Ocarina of Time",
     "Conker's Bad Fur Day",
+    "Diddy Kong Racing",
     "Donkey Kong 64",
     "F-Zero X",
     "Goemon's Great Adventure",
