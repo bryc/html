@@ -1,9 +1,5 @@
 <script>
 var gdata = {};
-
-
-
-
 gdata.xxx = {
     A1: [ // Good
     ],
@@ -46,46 +42,45 @@ gdata.xxx = {
 <script src=gba.js></script>
 <script src=wiiww.js></script>
 
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wdth,wght@0,75,100..700;1,75,100..700&display=swap" rel="stylesheet">
 
 <style>
-    body{margin:auto;font-family:IBM Plex Sans;font-size:16px;
-	overflow-x:hidden;
-	background:#191919;color:#EEE; margin-bottom:128px;}
-h1{
+body{margin:auto;font-family:IBM Plex Sans;font-size:16px;
+    overflow-x:hidden;
+    background:#191919;color:#EEE; margin-bottom:128px;}
+h1 {
     margin:0;
     padding:4px;
-	color:#fff;
+    color:#fff;
     text-align:center;
-	cursor:pointer;
-	background:#282828;
-	opacity:0.5;
+    cursor:pointer;
+    background:#282828;
+    opacity:0.5;
     border-bottom:3px solid #6663;
     margin-bottom:8px;
-	overflow:hidden;
+    overflow:hidden;
+    font-size:20px;
 }
-
 nav:hover{background:#222;cursor:pointer}
 nav:hover > h1{opacity:1;color:#FFF}
 nav.sel h1 {
-opacity:1;
-cursor:default;
-color:#FFF;
-background:#333;
+    opacity:1;
+    cursor:default;
+    color:#FFF;
+    background:#333;
 }
-h2{
+h2 {
     margin:0;
     padding:7px;
-	text-align:center;
-	background:#222;
+    text-align:center;
+    background:#222;
     border-bottom:2px solid #333;
-	font-size:16px;
+    font-size:16px;
 }
 
-h3{
+h3 {
     margin:0;
     margin-top:2px;
     padding:3px;
@@ -95,115 +90,84 @@ h3{
     text-align:center;
     opacity:0.8;
 }
-
-.container{
-  display:flex;
-  justify-content: center;
+.container {
+    display:flex;
+    justify-content: center;
 }
-
-fuc{display:flex;  flex-direction: column;
+fuc{display:flex; flex-direction: column;}
+section {
+    display:flex;
+    flex:1;
 }
-section{
-display:flex;
-flex:1;
-
-
- 
-
+nav {
+    width:112px;
+    background:#202020;
+    transition: all 0.1s ease-out;
+    padding-bottom:10px;
 }
-
-nav{
-
-width:112px;
-background:#202020;
-transition: all 0.1s ease-out;
-padding-bottom:10px;
+nav.sel {
+    cursor:default;
+    width:236px;
+    background:#252525;
+    box-shadow: 0 0 60px #0008;
+    z-index:2;
 }
-nav.sel{
-cursor:default;
-width:236px;
-background:#252525;
-box-shadow: 0 0 60px #0008;
-z-index:2;
+@media (min-width: 1920px) {
+    nav {width: 175px}
+    nav.sel {width: 300px}
 }
-
-nav div{
-opacity:0.7;
-  background: linear-gradient(to right, #fff 45%, #222);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+nav div {
+    opacity:0.7;
+    background: linear-gradient(to right, #fff 45%, #222);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
 }
-
-nav div.top, nav.sel div.top{
-font-weight:bold;
-  background: linear-gradient(to right, gold 60%, #27282b);
-  color:gold;
--webkit-background-clip: text;
+nav div.top, nav.sel div.top {
+    font-weight:bold;
+    background: linear-gradient(to right, gold 60%, #27282b);
+    color:gold;
+    -webkit-background-clip: text;
 }
-
-nav div.gg, nav.sel div.gg{
-  background: linear-gradient(to right, cyan 60%, #27282b);
-  color:cyan;
--webkit-background-clip: text;
+nav div.gg, nav.sel div.gg {
+    background: linear-gradient(to right, cyan 60%, #27282b);
+    color:cyan;
+    -webkit-background-clip: text;
 }
-
-
-
-
-nav.sel div{
-opacity:1;
-  background: linear-gradient(to right, #eee 60%, #27282b);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+nav.sel div {
+    opacity:1;
+    background: linear-gradient(to right, #eee 60%, #27282b);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
 }
-
-
 fuc {margin-right:9px;}
-
-[box] div{
-text-indent:10px;
-
-
-	white-space: nowrap;
+[box] div {
+    text-indent:10px;
+    white-space: nowrap;
 }
 nav.sel:hover{z-index:3}
-nav.sel div:hover{
-cursor:default;
-overflow:visible;
-  background: #353535;
-  -webkit-background-clip: revert;
-  -webkit-text-fill-color: revert;
-
-display:inline-block;
-min-width:100%;
-
- 
-  outline:4px solid #353535cc;
-
+nav.sel div:hover {
+    cursor:default;
+    overflow:visible;
+    background: #353535;
+    -webkit-background-clip: revert;
+    -webkit-text-fill-color: revert;
+    display:inline-block;
+    min-width:100%;
+    outline:4px solid #353535cc;
 }
-}
-
 [box] div:nth-child(even){zbackground:#8881}
-
 [box]:nth-child(even) {
     zbackground:#242529;
 }
-
-#hide{
-display:none}
-
-
-
+#hide {
+    display:none
+}
 div.menu {width:84px;text-align:right;user-select:none}
-
 div.menu a {color:#FFF; display:block; padding:7px 9px}
 div.menu a:hover{background:#222}
 #toggleExtra:hover {background:#333;cursor:pointer}
 div.menu a#sel {font-weight:bold;background:#333}
-
 </style>
-
-
 <section class="container" id=show>
 <fuc>
 <h2>🥇Good</h2>
@@ -230,7 +194,6 @@ div.menu a#sel {font-weight:bold;background:#333}
 </section>
 </fuc>
 </section>
-
 <section class="container" id=hide>
 <fuc>
 <h2>⛔Rejects</h2>
@@ -242,17 +205,12 @@ div.menu a#sel {font-weight:bold;background:#333}
 </section>
 </fuc>
 </section>
-
-
 <div class=menu style="position:fixed;top:0;left:0">
 <h2 title="Switch to/from Rejects" id=toggleExtra>😊</h2>
 <a href=#n64>N64</a>
 <a href=#sms>SMS/GG</a>
 <a href=#wiiww>WiiWare</a>
-<a href=#ps3>PS3</a>
 </div>
-
-
 
 <script>
 window.addEventListener(
@@ -266,7 +224,6 @@ window.addEventListener(
 if(location.hash) {
     doTheThing();
 }
-
 
 function doTheThing() {
     var linx = document.querySelectorAll('div.menu a');
@@ -293,56 +250,44 @@ function doTheThing() {
         }
     }
 
-
-
-
-
-
-
-	var good, total = 0;
+    var good, total = 0;
 
     var z = document.querySelectorAll("fuc h2");
 
-	var z0 = z[0].parentNode.querySelectorAll('div').length;
-	var z1 = z[1].parentNode.querySelectorAll('div').length;
-	var z2 = z[2].parentNode.querySelectorAll('div').length;
-	var z3 = z[3].parentNode.querySelectorAll('div').length;
+    var z0 = z[0].parentNode.querySelectorAll('div').length;
+    var z1 = z[1].parentNode.querySelectorAll('div').length;
+    var z2 = z[2].parentNode.querySelectorAll('div').length;
+    var z3 = z[3].parentNode.querySelectorAll('div').length;
     z[0].innerHTML =`🥇Good (${z0})`, total += z0;
     z[1].innerHTML =`🥈Decent (${z1})`, total += z1;
     z[2].innerHTML =`🥉Tolerable (${z2})`, total += z2;
-	good = total;
+    good = total;
     z[3].innerHTML =`⛔Rejects (${z3})`, total += z3;
 
-	document.title = `UML: ${location.hash.slice(1).toUpperCase()} - ${good} / ${total} (${((good/total)*100).toFixed(2)}%)`;
+    document.title = `UML: ${location.hash.slice(1).toUpperCase()} - ${good} / ${total} (${((good/total)*100).toFixed(2)}%)`;
 
-	var hdrz = document.querySelectorAll("#hdr");
-	for(var i = 0; i < hdrz.length; i++) {
-	hdrz[i].parentNode.onclick = dome;
-	}
-	
-	function dome() {
-	if(this.className !== "sel") {
+    var hdrz = document.querySelectorAll("#hdr");
+    for(var i = 0; i < hdrz.length; i++) {
+    hdrz[i].parentNode.onclick = dome;
+    }
+    
+    function dome() {
+    if(this.className !== "sel") {
         if(document.querySelector(".sel"))
         this.closest('section.container').querySelector(".sel").className = "";
         this.className = "sel";
-		
-	} else {
+    } else {}
     }
-	
-	}
 
-	document.querySelector("#toggleExtra").onclick = function() {
+    document.querySelector("#toggleExtra").onclick = function() {
     this.clickd = true;
     this.innerHTML = this.innerText==="😊" ? "☠️" : "😊";
     
-	var fac = document.querySelectorAll("section.container");
-	for(var i = 0; i < fac.length; i++)	{
+    var fac = document.querySelectorAll("section.container");
+    for(var i = 0; i < fac.length; i++) {
         if(fac[i].id === "show") fac[i].id = "hide";
         else{fac[i].id = "show";}
-	}
-	}
+    }
+    }
 }
-
-
-
 </script>
